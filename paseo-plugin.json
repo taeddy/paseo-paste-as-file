@@ -1,0 +1,8 @@
+{
+  "id": "paste-as-file",
+  "name": "Paste as File",
+  "description": "Attach clipboard text to the chat composer as a .txt file, whatever its length.",
+  "requirements": {
+    "paseo": ">=0.18.2"
+  }
+}
